@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Tracker</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Yknow</h1>
+        <p>Here is the site where you are watching "Yknow" for the day.</p>
+        <div>
+            <label for="">City/Zip Code:</label>
+            <input type="text" id="LocationInput" placeholder="Enter the city or Zip Code" class="location-input">
+        </div>
+    </header>
+    <section>
+        <div>
+            <img src="https://media.discordapp.net/attachments/1244843960757649428/1419094922480455831/FzzxQzzaEAEatKz.jpg?ex=68f220e3&is=68f0cf63&hm=2ba2682e1469e717055130be0bdf7be80fd8ee088bb0d911a26bf45bd72573f2&=&format=webp&width=583&height=408"
+             alt="Depicting the Forecast" 
+             id="forecast-image"
+             />
+        </div>
+        <div>
+             <h3>Forecast</h3>
+             <ul>
+                <li>
+                    <div>
+                        <h4>Date</h4>
+                        <span id="date-detail">Oct 16th,2025</span>
+                    </div>
+                </li>
+                                <li>
+                    <div>
+                        <h4>Weather</h4>
+                        <span id="weather-detail">Sunny</span>
+                    </div>
+                </li>
+                                <li>
+                    <div>
+                        <h4>Average Temperature</h4>
+                        <span id="temp-detail">80f</span>
+                    </div>
+                </li>
+                                </li>
+                                <li>
+                    <div>
+                        <h4>Humidity</h4>
+                        <span id="humid-detail">50%</span>
+                    </div>
+                </li>
+             </ul>
+        </div>
+
+        <div>
+            <button id="prev-button">Previous Day</button>
+            <button id="weather-button"> Get Weather</button>
+            <button id="next-button">Next Day </button>
+        </div>
+
+    </section>
+
+    <footer>
+        <ul>
+            <li>
+                <p>&copy; 2025 Yknow Tracker</p>
+            </li>
+            <li> <a href="https://www.linkedin.com/in/olivier-eloy-904b7732b/">Linkedin</a> </li>
+            <li> <a href="https://github.com/TheOllieMan">Github</a> </li>
+        </ul>
+    </footer>
+    <script type="module" scr="script.js"></script>
+
+</body>
+</html>
