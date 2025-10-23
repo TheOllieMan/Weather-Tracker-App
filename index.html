@@ -4,33 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather Tracker</title>
+    <link href="Style.css" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>Welcome to Yknow</h1>
-        <p>Here is the site where you are watching "Yknow" for the day.</p>
-        <div>
-            <label for="">City/Zip Code:</label>
+    <header class ="site-header">
+        <h class ="header-title"> Welcome to Yknow </h1>
+        <p class = "header-text">Here is the site where you are watching "Yknow" for the day. </p>
+        <div class = "location-container">
+            <label for=""class = "location-label">City/Zip Code:</label>
             <input type="text" id="LocationInput" placeholder="Enter the city or Zip Code" class="location-input">
         </div>
     </header>
-    <section>
-        <div>
+    <section class = "main-container">
+        <div class = "forecast-container">
             <img src="https://media.discordapp.net/attachments/1244843960757649428/1419094922480455831/FzzxQzzaEAEatKz.jpg?ex=68f220e3&is=68f0cf63&hm=2ba2682e1469e717055130be0bdf7be80fd8ee088bb0d911a26bf45bd72573f2&=&format=webp&width=583&height=408"
              alt="Depicting the Forecast" 
              id="forecast-image"
              />
         </div>
-        <div>
+        <div class = "forecast-info">
              <h3>Forecast</h3>
              <ul>
-                <li>
+                <li class="forecast-detail">
                     <div>
-                        <h4>Date</h4>
+                        <h4>Date class = </h4>
                         <span id="date-detail">Oct 16th,2025</span>
                     </div>
                 </li>
-                                <li>
+                                <li class="forecast-detail">
                     <div>
                         <h4>Weather</h4>
                         <span id="weather-detail">Sunny</span>
@@ -43,7 +44,7 @@
                     </div>
                 </li>
                                 </li>
-                                <li>
+                                <li class="forecast-detail">
                     <div>
                         <h4>Humidity</h4>
                         <span id="humid-detail">50%</span>
@@ -52,9 +53,9 @@
              </ul>
         </div>
 
-        <div>
+        <div class = "forecast-controls">
             <button id="prev-button">Previous Day</button>
-            <button id="weather-button"> Get Weather</button>
+            <button id="weather-button" class = "weather-button"> Get Weather</button>
             <button id="next-button">Next Day </button>
         </div>
 
